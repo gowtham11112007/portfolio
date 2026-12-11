@@ -2,3 +2,6 @@ node_modules/
 .DS_Store
 .env
 .vercel/
+
+# Contact form submissions (visitor names and emails) stay out of git
+contact_messages.json
